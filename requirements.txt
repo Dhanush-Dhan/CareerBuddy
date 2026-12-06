@@ -5,6 +5,7 @@
 fastapi==0.165.0
 uvicorn[standard]==0.55.0
 pydantic==2.14.4
+gunicorn
 
 # Agent (LangChain create_agent + Claude Haiku 5.5)
 langchain==1.5.2
